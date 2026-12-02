@@ -1,4 +1,4 @@
-# network-traffic-analysis# Network Traffic Analysis Using Wireshark
+# Network Traffic Analysis Using Wireshark
 
 ## Overview
 
